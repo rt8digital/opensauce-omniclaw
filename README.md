@@ -2,83 +2,118 @@
 
 <div align="center">
   <h3>Powered by Rotate Group (Pty) Ltd</h3>
-  <p><strong>Your Sovereign AI Assistant for All Sorts of Tasks!</strong></p>
+  <p><strong>The Sovereign AI Desktop OS & Professional Automation Suite</strong></p>
 
   [![License: MIT](https://img.shields.io/badge/License-MIT-001F3F.svg?style=for-the-badge&logoColor=white)](https://opensource.org/licenses/MIT)
-  [![Electron](https://img.shields.io/badge/Electron-Desktop-001F3F.svg?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
-  [![Gemini](https://img.shields.io/badge/Powered_by-Gemini-001F3F.svg?style=for-the-badge&logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
+  [![Electron](https://img.shields.io/badge/Platform-Electron-001F3F.svg?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
+  [![Gemini](https://img.shields.io/badge/AI-Google_Gemini-001F3F.svg?style=for-the-badge&logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
+  [![GitHub](https://img.shields.io/badge/GitHub-Repository-001F3F.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rt8digital/opensauce-omniclaw)
   [![Donation](https://img.shields.io/badge/Support-Donate-001F3F.svg?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/a7rium)
 </div>
 
 ---
 
 <div align="center" style="background-color: #001F3F; padding: 40px; border-radius: 12px; color: white; margin-bottom: 30px;">
-  <h2 style="color: #64FFDA;">Autonomous. Local. Agentic.</h2>
-  <p style="font-size: 1.1em; max-width: 800px; margin: 0 auto; line-height: 1.6;">
-    <b>OpenSauce: Omniclaw</b> is a cutting-edge, local-first AI agent platform designed to execute complex tasks directly within your environment. From deep legal research and contract versioning to full computer GUI automation and secure WhatsApp gateways, Omniclaw is the swiss-army knife of AI assistants.
+  <h2 style="color: #64FFDA;">Autonomous. Local. Professional.</h2>
+  <p style="font-size: 1.1em; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+    <b>OpenSauce: Omniclaw</b> is a unified agentic platform that transforms your local machine into a high-utility AI hub. It bridges the gap between LLM reasoning and system-level execution, allowing agents to browse the web, control your PC, and automate complex professional workflows while keeping your data strictly within your control.
   </p>
 </div>
 
-## 🚀 Key Hero Features
+## � Exclusive Modules
 
-### 💻 Computer Use & GUI Automation
-The agent can natively control your mouse and keyboard, navigate windows, and capture screen states to perform tasks precisely like a human assistant.
+### �️ High-Fidelity Computer Use
+Omniclaw grants AI agents the ability to operate your computer just like you do.
+- **Visual Perception**: Real-time screen capture and analysis.
+- **Native Interaction**: Precise mouse movement, keyboard strokes, and window management.
+- **Workflow Automation**: Automate repetitive tasks across any desktop application.
 
-### ⚖️ Legal & Contract Intelligence
-Optimized for the legal profession:
-- **Case Law Research**: Automated discovery across statutes and regulations.
-- **Contract Redlining**: Version comparison and automated redline generation.
-- **Document Discovery**: Massive-scale document parsing and analysis.
+### 🏛️ Legal-Tech Intelligence
+Specialized suite for legal professionals:
+- **Statutory Analysis**: Research across massive case law databases and regulations.
+- **Contract Redlining**: Smart versioning and redline generation for legal agreements.
+- **Document Discovery**: Parse, index, and analyze huge volumes of PDFs and documents.
 
-### 📲 Secure Communication Gateway
-Built with a production-ready **WhatsApp Gateway**. Control your agents remotely or have them respond autonomously in human-centric channels while maintaining local security.
+### 📲 Production WhatsApp Gateway
+A secure, production-ready gateway that allows you to interact with your agents over WhatsApp.
+- **Remote Commands**: Control your machine or request a task from any mobile device.
+- **Autonomous Responses**: Have the agent monitor and respond to clients or group messages.
+- **Media Support**: Send and receive images or documents for the agent to process on the fly.
 
-### 🔒 Privacy-Centric Architecture
-- **Sandboxed Execution**: Explicit "Allow/Deny" directory lists for file operations.
-- **Local Control**: Your data stays in your environment. Secure hardware-backed storage for API keys.
-- **Skill Discovery**: A modular system where you can load or write custom skills in plain Markdown.
+### 🌐 Web & Scraper Suite
+Powerful tools for the modern web:
+- **Headless Browsing**: Execute complex interactions like clicks, types, and form submissions.
+- **Python Scraper Engine**: Dynamic scraping with data extraction using Python.
+- **Stealth Mode**: Designed to mimic human behavior to avoid detection.
 
 ---
 
-## 🛠️ Built By
+## 🏗️ Project Structure
+
+To help with development, here is how the repository is organized:
+
+| Directory | Purpose |
+|-----------|---------|
+| `electron/` | Main process logic, system-level bridges, and preload scripts. |
+| `src/` | The React (Vite) frontend and core agent service logic. |
+| `src/services/skills/` | The "Brain" of the operation where tool handlers are defined. |
+| `build-resources/` | Bundling and automation scripts for dependencies (OCR/Python). |
+| `resources/` | Static assets and configuration templates. |
+
+---
+
+## ⚙️ Development Setup
+
+### 1. Requirements
+- **Node.js**: v18 or later is recommended.
+- **Python**: v3.10+ (required for the scraper and automation engines).
+- **Tesseract OCR**: For vision-based tasks (setup script included).
+
+### 2. Installation
+```bash
+# Clone the repo
+git clone https://github.com/rt8digital/opensauce-omniclaw.git
+cd v1
+
+# Install project dependencies
+npm install
+
+# Setup native dependencies (OCR, Python environments)
+npm run bundle-deps
+```
+
+### 3. Environment Config
+Rename `.env.example` to `.env` (or `.env.local`) and add your keys:
+```env
+GEMINI_API_KEY=your_key_here
+# Optional for advanced modules
+WHATSAPP_PHONE=your_number
+```
+
+### 4. Run Development Server
+```bash
+# Launches both Vite and Electron simultaneously
+npm run electron:dev
+```
+
+---
+
+## 🎨 Design Philosophy
+Omniclaw utilizes a **Deep Navy & Emerald** aesthetic (Glassmorphism), focusing on high-contrast readability and a premium "command center" feel.
+
+---
+
+## 🛠️ Credits & Sponsorship
 
 **Rotate Group (Pty) Ltd**
-Co-developed with passion by:
+Created by:
 - **Ilyas Shamoon** ([@rt8digital](https://github.com/rt8digital))
 - **John Quintin Bruce**
 
----
-
-## 💻 Getting Started
-
-### Prerequisites: Node.js (v18+)
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/rt8digital/opensauce-omniclaw.git
-   cd v1
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Configure Environment:**
-   Set the `GEMINI_API_KEY` in `.env.local` to start using the brain.
-
-4. **Launch the app:**
-   ```bash
-   npm run electron:dev
-   ```
-
----
-
-## 🤝 Community & Support
-
-- **Website**: [rt8.co.za](https://rt8.co.za)
-- **Contact**: [info@rt8.co.za](mailto:info@rt8.co.za)
-- **Donations**: If you love the project, support our development via **[PayPal](https://paypal.me/a7rium)**.
+### Support Us
+We are building the future of open-source agentic computing. Your support keeps us going:
+- ☕ **[Buy us a coffee / Donate via PayPal](https://paypal.me/a7rium)**
+- 📧 **Contact**: [info@rt8.co.za](mailto:info@rt8.co.za)
 
 ---
 
